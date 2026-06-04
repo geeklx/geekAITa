@@ -1,0 +1,6 @@
+{
+  "name": "GeekAITa",
+  "description": "基于十二星座的极客塔罗牌AI智能预测与分析应用。页面切换如卡牌般流畅，支持星座分析、卡牌拉取与Gemini AI深度解读吉凶运势。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
